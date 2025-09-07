@@ -1,0 +1,137 @@
+:root {
+  --bg-beige: #f7efe6;
+  --accent-pink: #ffd3e0;
+  --muted-pink: #f9c8d8;
+  --text-dark: #3b2f2f;
+  --card: #fff5f7;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Inter, system-ui, Arial, sans-serif;
+}
+body {
+  background: #f7efe6;
+  color: var(--text-dark);
+  padding: 20px;
+}
+
+/* layout */
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* navbar */
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 20px;
+  background: var(--card);
+  border-radius: 14px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+}
+.logo {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  font-weight: 700;
+  color: var(--text-dark);
+}
+.logo .dot {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  background: #f7efe6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+/* nav links */
+.nav-links {
+  display: flex;
+  gap: 14px;
+}
+.nav-links a {
+  padding: 8px 12px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: var(--text-dark);
+}
+.nav-links a:hover {
+  background: var(--accent-pink);
+}
+
+/* hero */
+.hero {
+  margin-top: 20px;
+  padding: 30px;
+  border-radius: 14px;
+  background: #fff;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+.hero-left {
+  flex: 1;
+}
+.hero-right {
+  width: 320px;
+  border-radius: 12px;
+  padding: 18px;
+  background: var(--accent-pink);
+}
+
+/* cards */
+.card {
+  padding: 16px;
+  border-radius: 12px;
+  background: var(--card);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+/* forms */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px;
+  border-radius: 12px;
+  background: var(--card);
+}
+.input,
+textarea,
+button {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #eed9df;
+  background: transparent;
+  color: var(--text-dark);
+}
+button {
+  cursor: pointer;
+  background: linear-gradient(90deg, var(--muted-pink), var(--accent-pink));
+  border: none;
+  font-weight: 600;
+}
+
+/* responsive */
+@media (max-width: 720px) {
+  .hero {
+    flex-direction: column;
+  }
+  .hero-right {
+    width: 100%;
+  }
+}
